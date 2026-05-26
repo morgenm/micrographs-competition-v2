@@ -1,0 +1,5 @@
+data/
+*.zip
+*.tar.gz
+micrograph_cleaner_base.ipynb
+.ipynb_checkpoints/
